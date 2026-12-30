@@ -7,8 +7,6 @@ dying disk.
 It is [EasyCopy3](https://github.com/Ubehage/EasyCopy-3) as native 64-bit programs, built with
 [UBE-Basic](https://github.com/Ubehage/UBE-Basic). It works the same way and has the same version number.
 
-The 64-bit programs are still being tested. The 32-bit EasyCopy3 is the finished program for Windows.
-
 ---
 
 ## Screenshots
